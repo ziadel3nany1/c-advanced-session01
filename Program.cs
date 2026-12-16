@@ -64,6 +64,13 @@
             //Is an interface that uses a type parameter to work with different data types.
             #endregion
 
+            #region Question 7
+            // 7.What is the 'struct' constraint? Write an example
+            //It's means that T must be a value type
+            Shop<int> shop = new Shop<int>();
+            shop.Value = 10;
+            #endregion
+
         }
     }
 
