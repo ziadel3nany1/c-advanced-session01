@@ -121,10 +121,13 @@
             // 15.What is covariance? Explain the 'out' keyword.
             IAnimal<Cat> cat01 = new CatShelter();
             IAnimal<Animal> animal01 = cat01;
-            
-
             #endregion
 
+            #region Question 16
+            // 16.What is contravariance? Explain the 'in' keyword.
+            IConsumer<Animal> animalConsumer = new AnimalConsumer();
+            IConsumer<Cat> catConsumer = animalConsumer;
+            #endregion
         }
     }
 
