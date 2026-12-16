@@ -142,7 +142,14 @@
             Counter<string> c3 = new Counter<string>();
 
             Console.WriteLine(Counter<int>.Count);    
-            Console.WriteLine(Counter<string>.Count); 
+            Console.WriteLine(Counter<string>.Count);
+            #endregion
+
+            #region Question 19
+            // 19.How can you inherit from a generic class?
+            IntBox box = new IntBox();
+            box.Value = 50;
+            Console.WriteLine(box.Value);
             #endregion
 
         }
