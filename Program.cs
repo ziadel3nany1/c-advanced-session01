@@ -97,6 +97,14 @@
             shelter.Show(animal);
             #endregion
 
+            #region Question 12
+            // 12.How do you apply multiple constraints? Write an example.
+            Cat cat = new Cat();
+            Repository<Cat> repository = new Repository<Cat>();
+            repository.Create();
+
+            #endregion
+
 
         }
     }

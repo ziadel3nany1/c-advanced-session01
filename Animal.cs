@@ -8,7 +8,8 @@ namespace c_advanced_session01
 {
     class Animal
     {
-        public void Eat()
+        public Animal() { }
+        public virtual void Eat()
         {
             Console.WriteLine("Animal Eating");
         }
