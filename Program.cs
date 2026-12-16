@@ -78,6 +78,13 @@
             store.Name = "Mohamed";
             #endregion
 
+            #region Question 9
+            // 9.What is the 'new()' constraint? Write an example.
+            //It's means that T must have constructor
+            Factory<Product> factory = new Factory<Product>();
+            factory.Create();
+            #endregion
+
         }
     }
 
