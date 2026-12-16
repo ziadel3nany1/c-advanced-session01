@@ -8,6 +8,19 @@
             a = b;
             b = temp;
         }
+        static T FindMax<T>(T[] items) where T : IComparable<T>
+        {
+            T max = items[0];
+            for(int i = 0; i < items.Length; i++)
+            {
+                if (items[i].CompareTo(max)> 0)
+                {
+                    max = items[i];
+                }
+
+            }
+            return max;
+        }
         static void Main(string[] args)
         {
 
@@ -38,6 +51,12 @@
             Swap(ref a,ref b);
             Console.WriteLine(a);
             Console.WriteLine(b);
+            #endregion
+
+            #region Question 5
+            // 5.Write a generic method FindMax<T> that finds maximum value
+            int[] arr = { 1, 9, 120 };
+            Console.WriteLine($"The Maximum of The array is {FindMax<int>(arr)}");
             #endregion
 
         }
