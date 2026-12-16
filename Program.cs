@@ -71,6 +71,13 @@
             shop.Value = 10;
             #endregion
 
+            #region Question 8
+            // 8.What is the 'class' constraint? Write an example.
+            //It's means that T must be a reference type
+            Store<string> store = new Store<string>();
+            store.Name = "Mohamed";
+            #endregion
+
         }
     }
 
