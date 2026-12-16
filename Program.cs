@@ -59,6 +59,11 @@
             Console.WriteLine($"The Maximum of The array is {FindMax<int>(arr)}");
             #endregion
 
+            #region Question 6
+            // 6.What is a generic interface? Write IRepository<T>.
+            //Is an interface that uses a type parameter to work with different data types.
+            #endregion
+
         }
     }
 
