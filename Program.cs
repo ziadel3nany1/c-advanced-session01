@@ -105,6 +105,10 @@
 
             #endregion
 
+            #region Question 13
+            // 13.What does the 'default' keyword do in generics?
+            //It returns the default value of a type
+            #endregion
 
         }
     }
