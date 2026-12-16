@@ -110,6 +110,13 @@
             //It returns the default value of a type
             #endregion
 
+            #region Question 14
+            // 14. Write a SafeList<T> that returns default when the index is invalid.
+            SafeList<int> list = new SafeList<int>(4);
+            list.Add(5);
+            list.Get(10);
+            #endregion
+
         }
     }
 
