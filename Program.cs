@@ -133,8 +133,18 @@
             // 17.What is the difference between covariance and contravariance?
             // Convariance : use out kayword , works with return types
             //contravariance : use in kayword , works with input parameter
-
             #endregion
+
+            #region Question 18
+            // 18.How do static members work in generic types?
+            Counter<int> c1 = new Counter<int>();
+            Counter<int> c2 = new Counter<int>();
+            Counter<string> c3 = new Counter<string>();
+
+            Console.WriteLine(Counter<int>.Count);    
+            Console.WriteLine(Counter<string>.Count); 
+            #endregion
+
         }
     }
 
