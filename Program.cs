@@ -128,6 +128,13 @@
             IConsumer<Animal> animalConsumer = new AnimalConsumer();
             IConsumer<Cat> catConsumer = animalConsumer;
             #endregion
+
+            #region Question 17
+            // 17.What is the difference between covariance and contravariance?
+            // Convariance : use out kayword , works with return types
+            //contravariance : use in kayword , works with input parameter
+
+            #endregion
         }
     }
 
