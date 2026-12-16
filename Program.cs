@@ -16,8 +16,14 @@
             Container<int> container = new Container<int>();
             container.Add(1);
             Console.WriteLine(container.Get());
-
             #endregion
+
+            #region Question 3
+            // 3.What are multiple type parameters? Write Pair<TKey, TValue>.
+            // We use more than one generic type in the same class
+            Pair<int, double> pair = new Pair<int, double>(0, 1.5);
+            #endregion
+
         }
     }
 
