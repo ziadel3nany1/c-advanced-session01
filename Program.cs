@@ -85,6 +85,12 @@
             factory.Create();
             #endregion
 
+            #region Question 10
+            // 10.What is the interface constraint? Write an example.
+            //It's means that T must implement a specific interface.
+            #endregion
+
+
         }
     }
 
