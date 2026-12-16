@@ -152,6 +152,19 @@
             Console.WriteLine(box.Value);
             #endregion
 
+            #region Question 20
+            // 20.Create a generic Cache<TKey, TValue> with Add, Get, Remove, Contains, and expiration support.
+            Cache<int, string> cache = new Cache<int, string>(10, 10);
+            cache.Add(10, "Mohamed");
+            cache.Add(9, "Ali");
+            Console.WriteLine(cache.Contains(9));
+            cache.Remove(9);
+            Console.WriteLine(cache.Contains(9));
+
+
+            #endregion
+
+
         }
     }
 
