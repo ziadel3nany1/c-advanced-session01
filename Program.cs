@@ -117,6 +117,14 @@
             list.Get(10);
             #endregion
 
+            #region Question 15
+            // 15.What is covariance? Explain the 'out' keyword.
+            IAnimal<Cat> cat01 = new CatShelter();
+            IAnimal<Animal> animal01 = cat01;
+            
+
+            #endregion
+
         }
     }
 
