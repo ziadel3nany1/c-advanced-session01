@@ -90,6 +90,13 @@
             //It's means that T must implement a specific interface.
             #endregion
 
+            #region Question 11
+            // 11.What is the base class constraint? Write an example.
+            Animal animal = new Animal();
+            AnimalShelter<Animal> shelter = new AnimalShelter<Animal>();
+            shelter.Show(animal);
+            #endregion
+
 
         }
     }
