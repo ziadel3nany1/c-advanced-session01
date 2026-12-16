@@ -1,0 +1,22 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace c_advanced_session01
+{
+    class Container <T>
+    {
+        private T item;
+        public void Add(T value)
+        {
+            item = value;
+        }
+        public T Get()
+        {
+            return item;
+        }
+
+    }
+}
